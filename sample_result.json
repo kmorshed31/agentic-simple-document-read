@@ -1,0 +1,7 @@
+{
+  "doc_path": "sample_doc.txt",
+  "decision": "ACTION_REQUIRED",
+  "summary": "We received reports of failed logins to the admin console after yesterday's deployment. Please investigate and restore access for the affected users.",
+  "next_step": "Create a task for an admin to handle the request.",
+  "used_model": "heuristic"
+}
